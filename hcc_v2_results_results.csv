@@ -1,0 +1,11 @@
+Prompt,Category,Specificity,N,Cosine Sim,Exact Match,Unique
+analytical_moderate,Analytical,Moderate,10,0.816,10%,10
+analytical_specific,Analytical,Specific,10,0.758,10%,10
+code_moderate,Code,Moderate,10,0.93,10%,10
+code_specific,Code,Specific,10,1.0,100%,1
+structured_moderate,Structured,Moderate,10,0.87,10%,10
+structured_specific,Structured,Specific,10,0.387,20%,9
+det_math,Deterministic,Locked,10,1.0,100%,1
+det_fact,Deterministic,Locked,10,1.0,100%,1
+det_logic,Deterministic,Locked,10,,100%,1
+det_code,Deterministic,Locked,10,0.84,90%,2

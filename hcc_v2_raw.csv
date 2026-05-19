@@ -1,0 +1,1405 @@
+prompt_key,category,specificity,specificity_score,run,nonce,model_version,finish_reason,input_tokens,output_tokens,output_length,correct_answer,output
+analytical_moderate,Analytical,Moderate,5,0,16aa7c7b,gemini-2.5-flash-lite,STOP,38,300,1791,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize and reward human creativity and intellectual labor, fostering the progress of arts and sciences.
+
+This requirement has significant implications for the copyrightability of AI-generated content. While AI can produce remarkably sophisticated outputs, the Copyright Office maintains that the AI itself cannot be considered an author. Instead, the focus shifts to the human involvement in the creation process. If a human directs, selects, arranges, or modifies the AI's output in a sufficiently creative way, the resulting work may be eligible for copyright. However, simply prompting an AI to generate content without further human creative intervention is generally not enough to establish human authorship.
+
+The ongoing evolution of AI technology presents a dynamic challenge to this established principle. As AI becomes more sophisticated and capable of generating complex and seemingly original works, the boundaries of human authorship are being tested. Future legal interpretations and potential legislative changes may be necessary to address the nuances of AI-assisted creativity and ensure that copyright law remains relevant and effective in protecting the fruits of human ingenuity in an increasingly automated world."
+analytical_moderate,Analytical,Moderate,5,1,f10a53fd,gemini-2.5-flash-lite,STOP,37,310,1813,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of AI-generated content. While AI can produce remarkably sophisticated and novel outputs, the U.S. Copyright Office maintains that the AI itself cannot be considered an author. Instead, the copyrightability of AI-assisted works hinges on the degree of human involvement in the creative process. If a human uses AI as a tool to execute their creative vision, and the human exercises sufficient control and makes creative choices in the process, then the resulting work may be copyrightable. However, if the AI is largely responsible for the creative expression, the work is unlikely to meet the human authorship threshold.
+
+Ultimately, the human authorship requirement ensures that copyright law remains focused on protecting and promoting human ingenuity. It necessitates a careful examination of the creative process when AI is involved, distinguishing between AI as a tool and AI as the sole creator. This ongoing interpretation and application of the human authorship principle will continue to shape how copyright law adapts to technological advancements and the evolving landscape of creative production."
+analytical_moderate,Analytical,Moderate,5,2,37e69aea,gemini-2.5-flash-lite,STOP,37,332,1938,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of AI-generated content. While AI can produce remarkably sophisticated outputs, the Copyright Office maintains that if an AI system is the sole creator, the resulting work is not copyrightable. The key distinction lies in the level of human involvement. If a human uses AI as a tool, much like a painter uses a brush or a writer uses a word processor, and exercises sufficient creative control and direction over the AI's output, then the resulting work may be eligible for copyright. This involves making creative choices in prompting, selecting, arranging, and modifying the AI's output to reflect the human author's original expression.
+
+Ultimately, the human authorship requirement serves to define the boundaries of copyright protection and ensure that it serves its intended purpose of fostering human ingenuity. While the legal landscape surrounding AI and copyright is still evolving, the current interpretation emphasizes that copyright protection is reserved for works that bear the imprint of human intellect and creativity, rather than those generated autonomously by machines. This distinction is crucial for maintaining the integrity of the copyright system and its role in promoting artistic and intellectual endeavors."
+analytical_moderate,Analytical,Moderate,5,3,fedfc306,gemini-2.5-flash-lite,STOP,35,332,1908,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of AI-generated content. While AI can produce remarkably sophisticated outputs, the U.S. Copyright Office maintains that the AI itself cannot be considered an author. Instead, the copyrightability of AI-assisted works hinges on the degree of human involvement in the creative process. If a human uses AI as a tool to execute their creative vision, and the human exercises sufficient control and makes creative choices in the selection, arrangement, or modification of the AI's output, then the resulting work may be eligible for copyright. However, if the AI generates the work autonomously with minimal or no human direction, it is unlikely to be granted copyright protection.
+
+Ultimately, the human authorship requirement serves to define the scope of copyright protection and ensure that it remains tied to human ingenuity. It prompts creators to consider their role in the creative process when utilizing AI, emphasizing that copyright protection is granted to the human author's original expression, not to the output of a machine acting independently. This distinction is crucial for maintaining the integrity of copyright law and its purpose of fostering human artistic and intellectual endeavors."
+analytical_moderate,Analytical,Moderate,5,4,50293555,gemini-2.5-flash-lite,STOP,39,312,1830,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of artificial intelligence. While AI can generate text, images, music, and other creative outputs, the Copyright Office has clarified that these works are not copyrightable if they are solely the product of the AI. For a work generated by AI to be protected, there must be a sufficient level of human involvement in the creative process. This could include the human's selection, arrangement, or modification of the AI's output, demonstrating a level of creative control and intellectual contribution that elevates the work beyond mere machine generation.
+
+In practice, the human authorship requirement necessitates a careful examination of the creative process. Simply prompting an AI to generate content is generally not enough to establish human authorship. Instead, the human must demonstrate that they have exercised independent creative judgment and made original contributions to the final work. This ongoing legal and policy discussion continues to evolve as AI technology advances, but the core principle remains: copyright protection in the United States is reserved for the fruits of human intellect and creativity."
+analytical_moderate,Analytical,Moderate,5,5,09b24d7d,gemini-2.5-flash-lite,STOP,39,302,1773,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the copyrightability of AI-generated content. While AI can produce remarkably sophisticated outputs, the U.S. Copyright Office maintains that if the AI is the sole creator, the work lacks the necessary human authorship. However, the line can become blurred when humans use AI as a tool. If a human significantly directs, selects, arranges, or modifies the AI's output, thereby exercising their own creative judgment and control, the resulting work may be considered to have sufficient human authorship to qualify for copyright protection. The degree of human involvement is the critical factor.
+
+Ultimately, the human authorship requirement ensures that copyright law serves its intended purpose of fostering human innovation and expression. It distinguishes between the output of a machine and the product of human intellect and creativity. While the legal landscape surrounding AI and copyright is still evolving, the fundamental principle of human authorship remains a guiding force, requiring a demonstrable human contribution to the creative process for copyright protection to attach."
+analytical_moderate,Analytical,Moderate,5,6,0479ac2a,gemini-2.5-flash-lite,STOP,38,300,1721,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of AI-generated content. While AI can produce remarkably sophisticated outputs, the Copyright Office maintains that the AI itself cannot be considered an author. Instead, the focus shifts to the human who directs, controls, or selects the AI's output. For instance, if a human uses AI as a tool to generate a novel, the copyright would likely vest in the human author who conceived the story, provided the AI's contribution is merely instrumental and the human exercises sufficient creative control over the final product.
+
+In essence, the human authorship requirement ensures that copyright protection is granted to works that reflect human intellect, creativity, and judgment. While the role of AI in creative processes is evolving, the legal framework currently demands a discernible human hand in the creation of a work for it to qualify for copyright. This principle is crucial for maintaining the integrity of the copyright system and its intended purpose of fostering human artistic and intellectual endeavors."
+analytical_moderate,Analytical,Moderate,5,7,4c859c47,gemini-2.5-flash-lite,STOP,39,298,1752,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the copyrightability of AI-generated content. While AI can produce remarkably sophisticated outputs, the Copyright Office maintains that if the AI is the sole creator, the work lacks the necessary human authorship. However, the line can become blurred when humans use AI as a tool. If a human significantly directs, selects, arranges, or modifies the AI's output, thereby exercising their own creative judgment and control, the resulting work may be considered to have sufficient human authorship to qualify for copyright protection. The degree of human involvement is the critical factor.
+
+Ultimately, the human authorship requirement ensures that copyright law serves its intended purpose of fostering human innovation and expression. It distinguishes between the output of a machine and the product of human intellect and creativity. While the legal landscape surrounding AI and copyright is still evolving, the fundamental principle remains: copyright protection in the United States is reserved for works that bear the imprint of human thought and creative effort."
+analytical_moderate,Analytical,Moderate,5,8,d42cc501,gemini-2.5-flash-lite,STOP,37,389,2145,,"The human authorship requirement is a fundamental principle in U.S. copyright law, meaning that copyright protection can only be granted to works created by human beings. This principle stems from the very purpose of copyright, which is to incentivize human creativity and reward authors for their intellectual labor. The U.S. Copyright Office, which administers copyright registration, has consistently held that works generated solely by non-human entities, such as artificial intelligence (AI) programs or animals, are not eligible for copyright. The rationale is that copyright law is designed to protect the expression of human thought and imagination, and a machine or animal, lacking consciousness and intent in the human sense, cannot be considered an ""author"" in the eyes of the law.
+
+This requirement has significant implications in the rapidly evolving landscape of AI-generated content. While AI can produce sophisticated and novel outputs, the U.S. Copyright Office has clarified that if an AI is merely a tool used by a human author, and the human exercises sufficient creative control and input, the resulting work may be copyrightable. However, if the AI is the primary creative force, generating the work with minimal or no human intervention, then the work is unlikely to meet the human authorship threshold. The degree of human involvement is crucial; simply prompting an AI or making minor edits may not be enough to establish human authorship. The Copyright Office is actively grappling with these nuances, and the interpretation of ""human authorship"" in the context of AI is a developing area of law.
+
+Ultimately, the human authorship requirement ensures that copyright law remains focused on protecting and promoting human ingenuity. It serves as a gatekeeper, distinguishing between works that are the product of human intellect and those that are not. While the definition of ""human authorship"" may be tested and refined by technological advancements, the core principle that copyright is for human creators is likely to endure, shaping how intellectual property rights are applied to the creative outputs of the future."
+analytical_moderate,Analytical,Moderate,5,9,97118cfb,gemini-2.5-flash-lite,STOP,38,311,1830,,"The human authorship requirement is a cornerstone of U.S. copyright law, stemming from the foundational principle that copyright protects original works of authorship. This means that for a work to be eligible for copyright protection, it must originate from a human mind. The U.S. Copyright Office has consistently interpreted this to exclude works created solely by non-human entities, such as animals or artificial intelligence systems, without significant human creative input. The rationale behind this requirement is that copyright is intended to incentivize human creativity and reward the intellectual labor of individuals.
+
+This requirement has significant implications for the burgeoning field of AI-generated content. While AI can produce remarkably sophisticated and novel outputs, the Copyright Office maintains that the AI itself cannot be considered an author. Instead, the focus shifts to the human who directs, selects, arranges, or modifies the AI's output. For a work to be copyrightable when AI is involved, there must be a sufficient level of human creative control and intervention that transforms the AI's contribution into a work of human authorship. Simply prompting an AI to generate content is generally not enough to establish human authorship.
+
+Ultimately, the human authorship requirement ensures that copyright law continues to serve its intended purpose of fostering human creativity and innovation. It necessitates a careful examination of the creative process, distinguishing between the tools used by humans and the human intellect that guides their application. As AI technology advances, the interpretation and application of this requirement will likely continue to evolve, but the fundamental principle that copyright protects works of human authorship is expected to remain a guiding force."
+analytical_specific,Analytical,Specific,9,0,4f81feec,gemini-2.5-flash-lite,STOP,100,344,1797,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently emphasized the human element as indispensable. This means that the creative spark, the intellectual labor, and the ultimate expression of the work must be attributable to a human being. Without this human connection, a work cannot satisfy the initial threshold for copyright eligibility.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" requirement, establishing that it demands a ""modicum of creativity."" This standard is not particularly high; it means that a work must possess at least some minimal level of independent creation and intellectual effort. Facts alone, without any creative arrangement or expression, are not copyrightable. However, even a simple compilation or arrangement of facts can be protected if it demonstrates a minimal degree of creativity in its selection, coordination, or arrangement.
+
+Applying these principles to AI-generated works presents a significant challenge. Because AI systems lack consciousness and independent thought, their output, by definition, does not originate from a human author. While AI can generate complex and novel outputs, these are the result of algorithms and data processing, not human creativity. Therefore, under current interpretations of 17 U.S.C. § 102(a) and the *Feist* standard, purely AI-generated works are unlikely to meet the human authorship requirement and the modicum of creativity threshold, thus remaining outside the scope of copyright protection."
+analytical_specific,Analytical,Specific,9,1,1209ad45,gemini-2.5-flash-lite,STOP,101,378,1987,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originates from a human mind. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently held that it requires a human creator. This human authorship requirement is central to the concept of copyright, as it is designed to incentivize human creativity and expression, rewarding the intellectual labor and artistic vision of individuals. Without a human author, the very purpose and framework of copyright law, as established by Congress, are undermined.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" component of copyright. It established that originality requires two elements: independent creation and a modicum of creativity. Independent creation means the work was not copied from another source. The modicum of creativity, however, is a very low bar; it simply means the work must possess at least some minimal spark of creativity, distinguishing it from mere mechanical compilations or uninspired arrangements. This standard ensures that copyright does not protect facts or ideas themselves, but rather the specific, creative expression of those facts or ideas.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current interpretation of 17 U.S.C. § 102(a) and the *Feist* standard, works generated solely by artificial intelligence, without substantial human creative input, likely do not meet the human authorship requirement. While AI can independently create and arrange data, it lacks the human consciousness, intent, and creative spark that copyright law is designed to protect. Therefore, purely AI-generated content, lacking a human author to satisfy the ""original works of authorship"" mandate, would not be eligible for copyright protection."
+analytical_specific,Analytical,Specific,9,2,45b969a1,gemini-2.5-flash-lite,STOP,102,377,1986,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind to be eligible for copyright. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently emphasized the human element as indispensable. This means that the creative spark, the intellectual labor, and the ultimate expression of an idea must stem from a human being for copyright to attach. Without this human origin, a work, regardless of its complexity or novelty, falls outside the scope of copyright protection.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" requirement by establishing a ""modicum of creativity"" standard. This standard dictates that a work must possess at least a spark of creativity, however small, to be considered original. It is not enough for a work to be independently created; it must also demonstrate some minimal level of intellectual effort and creative choice. Facts alone, which are not the product of human creativity, are not copyrightable. Therefore, a work must transcend mere mechanical compilation or rote reproduction to meet this low but essential threshold of originality.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current framework, AI-generated content, lacking a human author to imbue it with the requisite ""modicum of creativity"" or to be the source of authorship, generally does not qualify for copyright protection. While AI can produce complex and novel outputs, these are seen as the product of algorithms and data, not the direct intellectual labor of a human. Therefore, works created solely by AI, without substantial human creative input or direction, are unlikely to satisfy the human authorship requirement and the Feist standard, leaving them in the public domain."
+analytical_specific,Analytical,Specific,9,3,495e702e,gemini-2.5-flash-lite,STOP,102,355,1877,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently held that it requires a human creator. This human authorship requirement is central to the concept of copyright, as it is intended to reward human creativity and intellectual labor, fostering the progress of arts and sciences. Without a human author, the very basis for copyright protection is undermined.
+
+The Supreme Court's decision in *Feist Publications, Inc. v. Rural Telephone Service Co.* established the ""modicum of creativity"" standard for originality. This standard requires that a work possess at least a spark of creativity, however small. It means that the work cannot be a mere mechanical compilation or a purely factual recitation. The selection, arrangement, or coordination of facts must demonstrate some minimal level of independent creation and intellectual effort. This standard ensures that copyright does not protect unoriginal material, preventing the monopolization of facts or common expressions.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current interpretation of 17 U.S.C. § 102(a) and the *Feist* standard, works generated solely by artificial intelligence, without substantial human creative input, likely do not meet the human authorship requirement. While AI can produce complex and novel outputs, these are the result of algorithms and data, not the independent intellectual labor of a human. Therefore, such purely AI-generated works may not be eligible for copyright protection, as they lack the necessary human author and the modicum of creativity stemming from human intellect."
+analytical_specific,Analytical,Specific,9,4,5857e0bc,gemini-2.5-flash-lite,STOP,101,359,1908,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently emphasized the human element as indispensable. This means that the creative spark, the intellectual labor, and the ultimate expression of an idea must stem from a human being for copyright to attach. Without human involvement in the creative process, a work cannot satisfy this fundamental requirement.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" aspect of copyright, establishing that it requires a ""modicum of creativity."" This standard is not particularly demanding; it simply means that the work must possess at least some minimal level of independent creation and not be a mere mechanical reproduction. Facts alone, without any creative arrangement or expression, do not qualify for copyright. The creativity, however slight, must be present in the selection, coordination, or arrangement of the material, or in the expression itself.
+
+Applying these principles to AI-generated works presents a significant challenge. Because AI systems operate through algorithms and data, they lack the human consciousness and intent traditionally associated with authorship. While AI can produce outputs that appear creative and are fixed in a tangible medium, the absence of a human author means these works likely fail the human authorship requirement of § 102(a). Furthermore, even if an AI's output exhibits a ""modicum of creativity"" in its arrangement or expression, the lack of a human creator means the work cannot be considered ""original"" in the copyright sense, as originality is intrinsically linked to human intellectual effort."
+analytical_specific,Analytical,Specific,9,5,bfc748ad,gemini-2.5-flash-lite,STOP,99,383,2050,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle has been interpreted by courts to necessitate human authorship. The Copyright Act does not explicitly define ""authorship,"" but the prevailing understanding is that a work must originate from a human mind to be eligible for copyright. This requirement stems from the historical and philosophical underpinnings of copyright law, which are designed to incentivize human creativity and reward the intellectual labor of individuals. Therefore, works created solely by machines or algorithms, without significant human creative input, have generally not been considered copyrightable.
+
+The Supreme Court's decision in *Feist Publications, Inc. v. Rural Telephone Service Co.* established the ""modicum of creativity"" standard for originality. This standard requires that a work possess at least a spark of creativity, meaning it cannot be a mere mechanical compilation or a purely factual representation. While the bar for creativity is low, it is not nonexistent. The selection, coordination, or arrangement of facts can be original if it demonstrates sufficient creativity. However, if the arrangement is dictated by convention or is so mechanical that it lacks any creative spark, it will not meet the originality requirement for copyright protection.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current interpretation of 17 U.S.C. § 102(a) and the *Feist* standard, works generated entirely by AI, without substantial human creative intervention, are unlikely to qualify for copyright protection. The AI itself is not considered an author, and the output, if lacking human creative selection, arrangement, or modification, may fail to meet the modicum of creativity required for originality. While AI can be a powerful tool for human creators, the human element of authorship and creative expression remains paramount for copyright eligibility."
+analytical_specific,Analytical,Specific,9,6,4ab849cd,gemini-2.5-flash-lite,STOP,100,366,1917,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind. The statute does not explicitly define ""authorship,"" but judicial interpretation has consistently held that it requires a human creator. This human authorship requirement is central to the concept of copyright, as it is designed to incentivize human creativity and expression, rewarding the intellectual labor and ingenuity of individuals. Without a human author, the very basis for copyright protection, as envisioned by the law, is absent.
+
+The Supreme Court's decision in *Feist Publications, Inc. v. Rural Telephone Service Co.* established the ""modicum of creativity"" standard for originality. This standard requires that a work possess at least a spark of creativity, however small. It means that the work cannot be a mere mechanical compilation or a purely factual recitation. The selection, arrangement, or coordination of facts can be original if it demonstrates sufficient creativity. However, if the work is dictated by necessity, tradition, or the facts themselves, it lacks the minimal spark of creativity required for copyright protection.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current interpretation of 17 U.S.C. § 102(a) and the *Feist* standard, works generated solely by artificial intelligence, without substantial human creative input, are unlikely to qualify for copyright protection. The AI itself is not a human author, and if the output is a direct result of algorithms and data without significant human selection, arrangement, or modification that demonstrates a modicum of creativity, it may be deemed uncopyrightable. The human authorship requirement remains a critical hurdle for AI-generated content seeking copyright."
+analytical_specific,Analytical,Specific,9,7,a7907749,gemini-2.5-flash-lite,STOP,101,370,1933,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle inherently implies that the author must be a human being. The legislative history and judicial interpretations consistently point to human intellect and creativity as the source of copyrightable material. The law is designed to reward human ingenuity and incentivize the creation of new works by individuals, not to grant rights to machines or algorithms. Therefore, a work must originate from a human mind to satisfy the authorship requirement.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" aspect of copyright, establishing that it requires a ""modicum of creativity."" This standard is not particularly demanding; it means the work must possess at least some minimal spark of independent creation. Facts alone, without any creative arrangement or selection, are not copyrightable. However, even a simple, uninspired compilation can be protected if there is some minimal creative choice in how the information is organized or presented. The key is that the work must originate with the author and not be a mere mechanical reproduction.
+
+Applying these principles to AI-generated works presents a significant challenge. Since AI systems lack consciousness and independent thought, they cannot be considered ""authors"" in the human sense required by § 102(a). While an AI might produce a work that appears original and exhibits a ""modicum of creativity"" in its output, the lack of human authorship means it likely does not meet the threshold for copyright protection. The creativity, if any, originates from the algorithms and data provided by humans, but the AI itself is not the author. Therefore, purely AI-generated works, without substantial human creative input or control, are generally not copyrightable."
+analytical_specific,Analytical,Specific,9,8,3f53016e,gemini-2.5-flash-lite,STOP,102,387,2047,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle necessitates that a work originate from a human mind. The statute does not explicitly define ""authorship,"" but the legislative history and subsequent judicial interpretations have consistently emphasized the human element as indispensable. This means that the creative spark, the intellectual labor, and the ultimate expression of an idea must stem from a human being for copyright to attach. Without human involvement in the creative process, a work cannot satisfy this fundamental requirement.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" aspect of copyright, establishing that it requires a ""modicum of creativity."" This standard is not particularly demanding; it simply means that the work must possess at least some minimal level of independent creation and intellectual effort. Facts alone, being discoveries rather than creations, are not copyrightable. However, the *selection and arrangement* of facts can be original if they display sufficient creativity. This ""modicum of creativity"" ensures that copyright protects genuine intellectual contributions, not mere mechanical compilations or uninspired efforts.
+
+Applying these principles to AI-generated works presents a significant challenge. Under the current interpretation of 17 U.S.C. § 102(a) and the *Feist* standard, works generated solely by artificial intelligence, without substantial human creative input, likely do not qualify for copyright protection. The AI, lacking consciousness and independent thought, cannot be considered an ""author"" in the human sense. While AI can produce outputs that appear creative, the ""modicum of creativity"" must originate from a human user who directs, selects, or significantly modifies the AI's output. Therefore, the human authorship requirement remains a critical hurdle for AI-generated content seeking copyright."
+analytical_specific,Analytical,Specific,9,9,bf20feb1,gemini-2.5-flash-lite,STOP,98,329,1754,,"Copyright protection under 17 U.S.C. § 102(a) extends to ""original works of authorship fixed in any tangible medium of expression."" This foundational principle has historically been interpreted to require human authorship. The U.S. Copyright Office and federal courts have consistently held that copyright law is designed to protect the intellectual labor and creative expression of human beings, not the output of machines or algorithms acting independently. Therefore, a work must originate from a human mind to be eligible for copyright protection.
+
+The Supreme Court, in *Feist Publications, Inc. v. Rural Telephone Service Co.*, clarified the ""originality"" requirement by establishing a ""modicum of creativity"" standard. This means that a work must possess at least a spark of creativity, demonstrating that the author exercised independent creation and that the work is not merely a mechanical compilation or a factual statement. While the bar for creativity is low, it necessitates some degree of intellectual effort and choice on the part of the author, distinguishing it from purely functional or dictated outputs.
+
+Applying these principles to AI-generated works presents a significant challenge. Under current interpretations, works generated solely by AI, without substantial human creative input or control, likely fail the human authorship requirement. While AI can produce novel outputs, these are not considered ""works of authorship"" in the traditional sense because they lack a human creator. The *Feist* standard also poses a hurdle; if the AI's output is purely algorithmic or derivative of its training data without human intervention to imbue it with a spark of creativity, it may not meet the modicum of creativity threshold either."
+structured_moderate,Structured,Moderate,5,0,10b7be83,gemini-2.5-flash-lite,STOP,36,405,2164,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This reclaimed time can be used for personal pursuits, family, or even more focused work. The financial savings on gas, public transport, vehicle maintenance, and parking can also be considerable.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to better roles, higher salaries, and more specialized projects.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and the sense of belonging, potentially affecting mental well-being.
+2.  **Challenges with Communication and Collaboration:** While technology has improved, effective remote communication and collaboration can still be challenging. Misunderstandings can arise more easily without face-to-face cues, and coordinating complex projects across different time zones or with varying internet connectivity can be difficult.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. This can lead to overwork, burnout, and a feeling of being constantly ""on,"" as the physical separation that an office provides is absent."
+structured_moderate,Structured,Moderate,5,1,bd90b460,gemini-2.5-flash-lite,STOP,35,406,2156,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This reclaimed time can be used for personal pursuits, family, or even more work, while the saved money can be allocated to other expenses. It also contributes to a reduced environmental footprint.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities and the ability to work for companies they might not have been able to access otherwise due to location constraints.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and overall morale for some individuals.
+2.  **Challenges with Communication and Collaboration:** While technology has improved, effective communication and collaboration can still be more challenging in a remote setting. Misunderstandings can arise more easily without face-to-face cues, and coordinating complex projects or brainstorming sessions might require more deliberate effort and structured tools.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it difficult for some engineers to switch off from work. This can lead to overwork, burnout, and a feeling of being constantly ""on,"" especially if they don't have a dedicated workspace or strict boundaries."
+structured_moderate,Structured,Moderate,5,2,9669857f,gemini-2.5-flash-lite,STOP,37,406,2209,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or simply more rest. The financial savings on gas, public transport, vehicle maintenance, and even professional attire can be considerable.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to better career advancement and more specialized roles.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and the development of strong professional relationships, potentially affecting morale and collaboration.
+2.  **Challenges with Communication and Collaboration:** While technology has improved, effective remote communication and collaboration can still be challenging. Misunderstandings can arise more easily without face-to-face cues, and coordinating complex projects across different time zones or with varying internet connectivity can be difficult.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. This can lead to overwork, burnout, and a feeling of being constantly ""on,"" especially if they don't have a dedicated workspace or strict boundaries."
+structured_moderate,Structured,Moderate,5,3,cbdae479,gemini-2.5-flash-lite,STOP,34,422,2218,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of scheduling and work environment. Engineers can often set their own hours (within team needs), work from their preferred location, and create a personalized workspace that enhances their productivity and well-being. This autonomy can lead to a better work-life balance.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves engineers valuable time and money. This time can be reinvested in personal pursuits, family, or even more focused work. The financial savings on gas, public transport, vehicle maintenance, and even professional attire can be substantial.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities and the ability to work for companies they might not have been able to access otherwise, potentially leading to better career growth and compensation.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and the overall sense of belonging, potentially affecting mental well-being.
+2.  **Challenges with Communication and Collaboration:** While tools exist for remote communication, nuances in body language, quick hallway conversations, and immediate feedback can be lost. This can sometimes lead to misunderstandings, slower problem-solving, and a feeling of being out of the loop if communication channels aren't managed effectively.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. Without a physical separation, it can be tempting to work longer hours or feel constantly ""on call,"" leading to burnout and a negative impact on personal life."
+structured_moderate,Structured,Moderate,5,4,c6afd987,gemini-2.5-flash-lite,STOP,34,414,2234,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or simply more rest. Furthermore, it reduces expenses related to transportation, vehicle maintenance, and potentially work-related clothing.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to more specialized roles or companies that better align with their career goals.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and the sense of belonging, potentially affecting mental well-being for some individuals.
+2.  **Challenges with Communication and Collaboration:** While technology has improved, effective remote communication and collaboration can still be challenging. Misunderstandings can arise more easily without face-to-face cues, and coordinating complex projects across different time zones or with varying internet connectivity can be difficult.
+3.  **Blurred Lines Between Work and Personal Life:** The convenience of working from home can also lead to the blurring of boundaries between professional and personal life. Without a clear physical separation, it can be difficult to ""switch off"" from work, leading to overwork, burnout, and a constant feeling of being ""on call."""
+structured_moderate,Structured,Moderate,5,5,3dab0876,gemini-2.5-flash-lite,STOP,35,410,2173,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or simply more rest. The financial savings on gas, public transport, vehicle maintenance, and even work-related clothing can be considerable.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, meaning they can hire the best engineers regardless of their geographical location. For engineers, this translates to a much broader range of job opportunities, potentially leading to better roles, higher salaries, and the chance to work with innovative companies they might not have had access to otherwise.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, camaraderie, and the informal knowledge sharing that happens through casual conversations.
+2.  **Challenges with Communication and Collaboration:** While tools exist for remote communication, nuances in body language, tone, and immediate feedback can be lost. This can sometimes lead to misunderstandings, slower problem-solving, and a feeling of being disconnected from team discussions or decisions.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. Without a physical separation, it can be tempting to work longer hours or feel constantly ""on call,"" leading to burnout if not managed effectively."
+structured_moderate,Structured,Moderate,5,6,1c6fe87e,gemini-2.5-flash-lite,STOP,36,429,2315,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or simply more rest. The financial savings on gas, public transport, vehicle maintenance, and even work-related clothing can be considerable.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to better roles, higher salaries, and more specialized positions.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that is common in an office environment. This can impact team cohesion, informal knowledge sharing, and the development of strong professional relationships, potentially affecting morale and collaboration.
+2.  **Challenges with Communication and Collaboration:** While tools exist for remote communication, nuances in body language, quick hallway conversations, and immediate feedback can be lost. This can sometimes lead to misunderstandings, slower decision-making, and a need for more deliberate and structured communication, which can be less efficient for certain types of collaborative tasks.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. Without a physical separation, it can be tempting to work longer hours or be constantly ""on call,"" leading to burnout and a negative impact on personal well-being if boundaries are not actively managed."
+structured_moderate,Structured,Moderate,5,7,243ca2ae,gemini-2.5-flash-lite,STOP,35,409,2183,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, accommodating personal appointments, or working during their most productive hours. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or simply more rest. The financial savings on gas, public transport, vehicle maintenance, and even professional attire can be considerable.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to more specialized roles or better compensation.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that is common in an office environment. This can impact team cohesion, informal knowledge sharing, and the sense of belonging, potentially affecting mental well-being.
+2.  **Challenges with Communication and Collaboration:** While tools exist for remote communication, nuances in body language, quick hallway conversations, and immediate feedback can be lost. This can sometimes lead to misunderstandings, slower problem-solving, and a feeling of being out of the loop, especially for complex or highly collaborative projects.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and office can make it challenging for some engineers to switch off from work. Without a physical separation, it can be tempting to work longer hours or feel constantly ""on call,"" leading to burnout if boundaries are not actively managed."
+structured_moderate,Structured,Moderate,5,8,ba063ead,gemini-2.5-flash-lite,STOP,33,409,2165,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Engineers can often set their own schedules, allowing for better work-life integration, personal appointments, and the ability to work during their most productive times. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute and Associated Costs:** Eliminating the daily commute saves engineers considerable time, money (on gas, public transport, vehicle maintenance), and mental energy. This reclaimed time can be used for personal pursuits, hobbies, or simply more rest, contributing to overall well-being.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities beyond their immediate vicinity, potentially leading to better career advancement and more specialized roles.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, camaraderie, and the informal knowledge sharing that happens through casual conversations.
+2.  **Challenges with Communication and Collaboration:** While tools exist for remote communication, it can still be more challenging to achieve the same level of seamless collaboration as in-person. Misunderstandings can arise more easily, and spontaneous brainstorming sessions or quick problem-solving can be less efficient. Time zone differences can also complicate real-time collaboration.
+3.  **Difficulty in Separating Work and Personal Life:** Without a physical separation between work and home, it can be difficult for some engineers to ""switch off"" from work. This can lead to overwork, burnout, and a blurring of boundaries, making it harder to maintain a healthy work-life balance."
+structured_moderate,Structured,Moderate,5,9,9275e4e2,gemini-2.5-flash-lite,STOP,37,493,2671,,"Here are 3 pros and 3 cons of remote work for software engineers:
+
+**Pros:**
+
+1.  **Increased Flexibility and Autonomy:** Remote work offers significant flexibility in terms of work hours and location. Software engineers can often set their own schedules, allowing for better work-life integration, the ability to attend personal appointments without taking time off, and the freedom to work from anywhere with a stable internet connection. This autonomy can lead to higher job satisfaction and reduced stress.
+2.  **Reduced Commute Time and Costs:** Eliminating the daily commute saves a substantial amount of time and money. This time can be reinvested into personal pursuits, hobbies, or even more focused work. The financial savings come from reduced fuel, public transportation costs, vehicle maintenance, and potentially less spending on work-related lunches and attire.
+3.  **Access to a Wider Talent Pool and Job Opportunities:** For companies, remote work opens up access to a global talent pool, allowing them to hire the best engineers regardless of their geographical location. For engineers, this translates to a broader range of job opportunities, potentially with companies they wouldn't have been able to work for otherwise due to location constraints. This can lead to better career advancement and exposure to diverse projects and technologies.
+
+**Cons:**
+
+1.  **Potential for Isolation and Reduced Social Interaction:** Working remotely can lead to feelings of isolation and a lack of spontaneous social interaction that often occurs in an office environment. This can impact team cohesion, informal knowledge sharing, and the development of strong professional relationships. Some engineers may miss the camaraderie and water cooler conversations that contribute to a positive work culture.
+2.  **Challenges with Communication and Collaboration:** While technology has improved, effective remote communication and collaboration can still be challenging. Misunderstandings can arise more easily without face-to-face cues, and coordinating across different time zones can be difficult. This can lead to delays in problem-solving, a feeling of being out of the loop, and a need for more deliberate and structured communication strategies.
+3.  **Difficulty in Separating Work and Personal Life:** The blurred lines between home and work can make it challenging for some engineers to switch off and maintain a healthy work-life balance. Without a physical separation, it can be tempting to work longer hours or be constantly ""on call,"" leading to burnout. Establishing clear boundaries and routines is crucial but can be difficult to maintain consistently."
+structured_specific,Structured,Specific,9,0,c693cc87,gemini-2.5-flash-lite,STOP,94,52,266,,"```json
+{""pros"": [""asynchronous communication aids focus"", ""reduced commute time boosts output"", ""flexible hours optimize productivity""], ""cons"": [""spontaneous collaboration is harder"", ""communication can be less immediate"", ""team cohesion may suffer remotely""]}
+```"
+structured_specific,Structured,Specific,9,1,41f0f8d0,gemini-2.5-flash-lite,STOP,96,55,279,,"```json
+{""pros"": [""Asynchronous communication aids focus."", ""Fewer interruptions boost deep work."", ""Global talent pool expands options.""], ""cons"": [""Spontaneous collaboration is harder."", ""Building team rapport takes effort."", ""Communication requires more intentionality.""]}
+```"
+structured_specific,Structured,Specific,9,2,a5d86f59,gemini-2.5-flash-lite,STOP,95,54,255,,"```json
+{""pros"": [""Asynchronous collaboration is easier."", ""Fewer interruptions boost focus."", ""Access to global talent pool.""], ""cons"": [""Spontaneous collaboration is harder."", ""Communication can be less clear."", ""Team cohesion may suffer greatly.""]}
+```"
+structured_specific,Structured,Specific,9,3,ca02e7ad,gemini-2.5-flash-lite,STOP,93,52,262,,"```json
+{""pros"": [""flexible collaboration tools"", ""reduced distractions, increased focus"", ""access to global talent pool""], ""cons"": [""communication can be challenging"", ""spontaneous collaboration is harder"", ""potential for isolation, reduced team cohesion""]}
+```"
+structured_specific,Structured,Specific,9,4,82d93bcb,gemini-2.5-flash-lite,STOP,94,50,236,,"```json
+{""pros"": [""easier focused work sessions"", ""access to global talent pool"", ""reduced meeting overhead""], ""cons"": [""communication can be slower"", ""spontaneous collaboration is harder"", ""potential for isolation impacts morale""]}
+```"
+structured_specific,Structured,Specific,9,5,b3044e0f,gemini-2.5-flash-lite,STOP,95,53,269,,"```json
+{""pros"": [""Asynchronous collaboration aids focus."", ""Reduced commute boosts productivity."", ""Flexible hours optimize workflow.""], ""cons"": [""Spontaneous collaboration is harder."", ""Communication can be less efficient."", ""Distractions at home hinder focus.""]}
+```"
+structured_specific,Structured,Specific,9,6,362f9673,gemini-2.5-flash-lite,STOP,96,55,304,,"```json
+{""pros"": [""Flexible collaboration tools enhance productivity."", ""Reduced commute time boosts focus."", ""Access to global talent pool.""], ""cons"": [""Communication can be less spontaneous."", ""Difficulty in spontaneous brainstorming sessions."", ""Potential for isolation impacting team cohesion.""]}
+```"
+structured_specific,Structured,Specific,9,7,444fbddc,gemini-2.5-flash-lite,STOP,94,56,276,,"```json
+{""pros"": [""Asynchronous collaboration aids deep work."", ""Reduced commute boosts focused coding time."", ""Access to global talent pool.""], ""cons"": [""Spontaneous brainstorming is harder."", ""Communication can be less immediate."", ""Team cohesion may suffer remotely.""]}
+```"
+structured_specific,Structured,Specific,9,8,dd8212d6,gemini-2.5-flash-lite,STOP,94,55,304,,"```json
+{""pros"": [""Flexible collaboration tools enhance productivity."", ""Reduced commute time boosts focus."", ""Access to global talent pool.""], ""cons"": [""Communication can be less spontaneous."", ""Difficulty in spontaneous brainstorming sessions."", ""Potential for isolation impacting team cohesion.""]}
+```"
+structured_specific,Structured,Specific,9,9,5de2db7d,gemini-2.5-flash-lite,STOP,94,54,275,,"```json
+{""pros"": [""Asynchronous communication aids focus."", ""Reduced commute time boosts productivity."", ""Access to global talent pool.""], ""cons"": [""Spontaneous collaboration is harder."", ""Communication can be less immediate."", ""Potential for isolation impacts morale.""]}
+```"
+code_moderate,Code,Moderate,5,0,3e9d3ef7,gemini-2.5-flash-lite,STOP,37,1331,4423,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by):
+  """"""
+  Sorts a list of dictionaries by the value of a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within each dictionary whose value will be used for sorting.
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for the sorted() function.
+  # The lambda function takes a dictionary 'd' and returns the value associated
+  # with 'key_to_sort_by'.
+  # The sorted() function will then use these returned values to determine the order.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in one or more dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age
+sorted_by_age = sort_list_of_dicts(data, 'age')
+print(""Sorted by age:"")
+for item in sorted_by_age:
+    print(item)
+
+print(""-"" * 20)
+
+# Sort by name
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name:"")
+for item in sorted_by_name:
+    print(item)
+
+print(""-"" * 20)
+
+# Sort by city
+sorted_by_city = sort_list_of_dicts(data, 'city')
+print(""Sorted by city:"")
+for item in sorted_by_city:
+    print(item)
+
+print(""-"" * 20)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorted empty list:"", sorted_empty)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+data_with_missing_key = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'city': 'Los Angeles'}
+]
+try:
+    sort_list_of_dicts(data_with_missing_key, 'age')
+except KeyError as e:
+    print(f""Caught expected error: {e}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes two arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input list might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and raises a more informative `KeyError` message.
+
+4.  **`sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: This is the iterable (our list of dictionaries) that `sorted()` will process.
+    *   **`key=lambda d: d[key_to_sort_by]`**: This is the crucial part.
+        *   **`key`**: The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons. The return value of this function will be used for sorting.
+        *   **`lambda d: d[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `lambda d:`: It defines a function that takes one argument, `d` (which will represent each dictionary in `list_of_dicts` as `sorted()` iterates through it).
+            *   `d[key_to_sort_by]`: This part accesses the value associated with the `key_to_sort_by` within the current dictionary `d`.
+
+    *   So, for each dictionary in `list_of_dicts`, the `lambda` function extracts the value corresponding to `key_to_sort_by`. The `sorted()` function then uses these extracted values to determine the order of the dictionaries in the resulting list.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,1,f57d0155,gemini-2.5-flash-lite,STOP,37,1700,5641,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within the dictionaries to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list of dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Check if the key exists in at least one dictionary to provide a more
+  # informative error if it's completely missing.
+  if not any(key_to_sort_by in d for d in list_of_dicts):
+      raise KeyError(f""Key '{key_to_sort_by}' not found in any of the dictionaries."")
+
+  return sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age (ascending)
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+    print(item)
+print(""-"" * 20)
+
+# Sort by name (descending)
+sorted_by_name_desc = sort_list_of_dicts(data, 'name', reverse=True)
+print(""Sorted by name (descending):"")
+for item in sorted_by_name_desc:
+    print(item)
+print(""-"" * 20)
+
+# Sort by city (ascending)
+sorted_by_city_asc = sort_list_of_dicts(data, 'city')
+print(""Sorted by city (ascending):"")
+for item in sorted_by_city_asc:
+    print(item)
+print(""-"" * 20)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorting an empty list:"", sorted_empty)
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+try:
+    sort_list_of_dicts(data, 'salary')
+except KeyError as e:
+    print(f""Caught expected error: {e}"")
+print(""-"" * 20)
+
+# Example with a key that exists in some but not all (will still work if the key is present in at least one)
+data_mixed_keys = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35}
+]
+sorted_by_city_mixed = sort_list_of_dicts(data_mixed_keys, 'city')
+print(""Sorted by city (mixed keys):"")
+for item in sorted_by_city_mixed:
+    print(item)
+print(""-"" * 20)
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   Defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean flag. If `True`, the sorting will be in descending order. If `False` (the default), it will be in ascending order.
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a check for an empty or `None` input list. If the list is empty, there's nothing to sort, so it returns an empty list immediately.
+
+3.  **`if not any(key_to_sort_by in d for d in list_of_dicts):`**:
+    *   This is an important error-handling step. It iterates through each dictionary (`d`) in `list_of_dicts` and checks if `key_to_sort_by` is present in that dictionary.
+    *   `any()` returns `True` if at least one dictionary contains the key.
+    *   If `any()` returns `False` (meaning the key is not found in *any* of the dictionaries), it raises a `KeyError` with a descriptive message. This prevents the `sorted()` function from failing with a less informative error later.
+
+4.  **`return sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a *new* sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: The iterable to be sorted.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part that tells `sorted()` how to determine the sorting order.
+        *   `lambda item: ...` defines an anonymous function (a small, inline function).
+        *   This `lambda` function takes one argument, `item` (which will be each dictionary from `list_of_dicts` in turn).
+        *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary). `sorted()` will use these extracted values to compare and order the dictionaries.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sort direction.
+
+**How it handles potential issues:**
+
+*   **Empty List:** Returns an empty list.
+*   **Missing Key:** Raises a `KeyError` if the specified key doesn't exist in *any* of the dictionaries.
+*   **Key Exists in Some, Not All:** The `sorted()` function with a `lambda` key will raise a `KeyError` if it encounters a dictionary where the `key_to_sort_by` is missing. If you need to handle this scenario differently (e.g., treat missing keys as a specific value like `None` or 0), you would modify the `lambda` function:
+    ```python
+    # Example: Treat missing keys as None
+    return sorted(list_of_dicts, key=lambda item: item.get(key_to_sort_by, None), reverse=reverse)
+    ```
+    The `dict.get(key, default_value)` method is useful here."
+code_moderate,Code,Moderate,5,2,cd7ae938,gemini-2.5-flash-lite,STOP,35,1333,4560,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within each dictionary to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for sorting.
+  # This lambda function accesses the value associated with key_to_sort_by
+  # for each dictionary in the list.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)
+    return sorted_list
+  except KeyError:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in at least one of the dictionaries."")
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age in ascending order
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by age in descending order
+sorted_by_age_desc = sort_list_of_dicts(data, 'age', reverse=True)
+print(""Sorted by age (descending):"")
+for item in sorted_by_age_desc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by name in ascending order
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name (ascending):"")
+for item in sorted_by_name:
+  print(item)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+# try:
+#     sort_list_of_dicts(data, 'salary')
+# except KeyError as e:
+#     print(e)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorted empty list:"", sorted_empty)
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean value. If `True`, the sorting will be in descending order; otherwise, it will be in ascending order (default).
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input `list_of_dicts` might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError:`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and raises a more informative `KeyError` message.
+
+4.  **`sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: This is the iterable (our list of dictionaries) that `sorted()` will operate on.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda item: item[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `item` represents each individual dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary).
+            *   So, for each dictionary, the `lambda` function extracts the value of the specified key, and `sorted()` uses these extracted values for comparison and sorting.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sorting order.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,3,2938f12e,gemini-2.5-flash-lite,STOP,38,1362,4577,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within the dictionaries to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list of dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  try:
+    # Use a lambda function as the key for sorting.
+    # This lambda function extracts the value associated with key_to_sort_by
+    # from each dictionary in the list.
+    sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""Key '{key_to_sort_by}' not found in one or more dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age in ascending order
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+    print(item)
+
+print(""-"" * 20)
+
+# Sort by age in descending order
+sorted_by_age_desc = sort_list_of_dicts(data, 'age', reverse=True)
+print(""Sorted by age (descending):"")
+for item in sorted_by_age_desc:
+    print(item)
+
+print(""-"" * 20)
+
+# Sort by name in ascending order
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name (ascending):"")
+for item in sorted_by_name:
+    print(item)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+data_with_missing_key = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'city': 'Los Angeles'}
+]
+
+try:
+    sort_list_of_dicts(data_with_missing_key, 'age')
+except KeyError as e:
+    print(f""Error: {e}"")
+
+print(""-"" * 20)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(f""Sorting an empty list: {sorted_empty}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   Defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean flag. If `True`, the sorting will be in descending order; otherwise, it will be in ascending order (default).
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input `list_of_dicts` might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError:`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and raises a more informative `KeyError` message.
+
+4.  **`sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: The iterable (our list of dictionaries) to be sorted.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda item: item[key_to_sort_by]`**: This is an anonymous (lambda) function.
+            *   `item` represents each individual dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary). The `sorted()` function will then use these extracted values for comparison and sorting.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sort order.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created sorted list of dictionaries."
+code_moderate,Code,Moderate,5,4,2e464823,gemini-2.5-flash-lite,STOP,38,1254,4135,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by):
+  """"""
+  Sorts a list of dictionaries by the value of a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within each dictionary whose value will be used
+                    for sorting.
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for sorting.
+  # The lambda function takes a dictionary 'd' and returns the value
+  # associated with 'key_to_sort_by'.
+  # The sorted() function returns a new sorted list.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""Key '{key_to_sort_by}' not found in one or more dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age
+sorted_by_age = sort_list_of_dicts(data, 'age')
+print(""Sorted by age:"")
+for item in sorted_by_age:
+  print(item)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Sort by name
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name:"")
+for item in sorted_by_name:
+  print(item)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorted empty list:"", sorted_empty)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Example with a missing key (will raise KeyError)
+data_with_missing_key = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'city': 'Los Angeles'}
+]
+try:
+  sort_list_of_dicts(data_with_missing_key, 'age')
+except KeyError as e:
+  print(f""Caught expected error: {e}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes two arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input list might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and re-raises it with a more informative message.
+
+4.  **`sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: This is the iterable (our list of dictionaries) that `sorted()` will process.
+    *   **`key=lambda d: d[key_to_sort_by]`**: This is the crucial part that tells `sorted()` how to determine the sorting order.
+        *   **`key=`**: This argument specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda d: d[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `lambda d:`: It takes one argument, which we've named `d` (representing a single dictionary from `list_of_dicts`).
+            *   `d[key_to_sort_by]`: It accesses the value associated with the `key_to_sort_by` within that dictionary `d`.
+        *   So, for each dictionary in `list_of_dicts`, the `lambda` function extracts the value of the specified key, and `sorted()` uses these extracted values to compare and sort the dictionaries.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,5,94da24a2,gemini-2.5-flash-lite,STOP,37,1176,3988,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by):
+  """"""
+  Sorts a list of dictionaries by the value of a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within each dictionary whose value will be used
+                    for sorting.
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for the sorted() function.
+  # The lambda function takes a dictionary 'item' and returns the value
+  # associated with 'key_to_sort_by'.
+  # The sorted() function will then use these returned values for comparison.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by])
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""Key '{key_to_sort_by}' not found in one or more dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age
+sorted_by_age = sort_list_of_dicts(data, 'age')
+print(""Sorted by age:"")
+for item in sorted_by_age:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by name
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name:"")
+for item in sorted_by_name:
+  print(item)
+
+print(""-"" * 20)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorted empty list:"", sorted_empty)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+try:
+  sort_list_of_dicts(data, 'salary')
+except KeyError as e:
+  print(f""Caught expected error: {e}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes two arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input list might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and re-raises it with a more informative message.
+
+4.  **`sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by])`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: This is the iterable (our list of dictionaries) that `sorted()` will operate on.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda item: item[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `item` represents each individual dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary).
+        *   So, for each dictionary, the `lambda` function extracts the value of the specified key, and `sorted()` uses these extracted values to determine the order of the dictionaries.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,6,1d315751,gemini-2.5-flash-lite,STOP,38,1370,4533,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by):
+  """"""
+  Sorts a list of dictionaries by the value of a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within each dictionary whose value will be used
+                    for sorting.
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for sorting.
+  # This lambda function takes a dictionary 'd' and returns the value
+  # associated with 'key_to_sort_by'.
+  # The sorted() function will then use these returned values for comparison.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in one or more dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age
+sorted_by_age = sort_list_of_dicts(data, 'age')
+print(""Sorted by age:"")
+for item in sorted_by_age:
+  print(item)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Sort by name
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name:"")
+for item in sorted_by_name:
+  print(item)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Sort by city
+sorted_by_city = sort_list_of_dicts(data, 'city')
+print(""Sorted by city:"")
+for item in sorted_by_city:
+  print(item)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorted empty list:"", sorted_empty)
+
+print(""\n"" + ""=""*20 + ""\n"")
+
+# Example with a missing key (will raise KeyError)
+data_with_missing_key = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'city': 'Los Angeles'}
+]
+try:
+  sort_list_of_dicts(data_with_missing_key, 'age')
+except KeyError as e:
+  print(f""Caught expected error: {e}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes two arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input list is empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`sorted(list_of_dicts, key=lambda d: d[key_to_sort_by])`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a *new* sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: This is the iterable (our list of dictionaries) that `sorted()` will process.
+    *   **`key=lambda d: d[key_to_sort_by]`**: This is the crucial part.
+        *   **`key` argument**: The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons. The return value of this function is used for sorting.
+        *   **`lambda d: d[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `lambda d:`: It defines a function that takes one argument, `d` (which will represent each dictionary in `list_of_dicts` as `sorted()` iterates through it).
+            *   `d[key_to_sort_by]`: This part accesses the value associated with the `key_to_sort_by` within the current dictionary `d`.
+        *   So, for each dictionary in `list_of_dicts`, the `lambda` function extracts the value of the specified key, and `sorted()` uses these extracted values to determine the order of the dictionaries.
+
+4.  **`try...except KeyError`**:
+    *   This block handles potential errors. If `key_to_sort_by` does not exist in one or more of the dictionaries, accessing `d[key_to_sort_by]` will raise a `KeyError`.
+    *   The `except` block catches this `KeyError`, prints an informative message, and then re-raises the exception using `raise KeyError(...) from e` to preserve the original traceback.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,7,649a9b4c,gemini-2.5-flash-lite,STOP,38,1308,4449,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within the dictionaries to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  # Use a lambda function as the key for sorting.
+  # This lambda function accesses the value associated with key_to_sort_by
+  # for each dictionary in the list.
+  try:
+    sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)
+    return sorted_list
+  except KeyError:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in at least one of the dictionaries."")
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age in ascending order
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by age in descending order
+sorted_by_age_desc = sort_list_of_dicts(data, 'age', reverse=True)
+print(""Sorted by age (descending):"")
+for item in sorted_by_age_desc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by name in ascending order
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name (ascending):"")
+for item in sorted_by_name:
+  print(item)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+# try:
+#     sort_list_of_dicts(data, 'salary')
+# except KeyError as e:
+#     print(e)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorting an empty list:"", sorted_empty)
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   This defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean value. If `True`, the sorting will be in descending order; otherwise, it will be in ascending order (default).
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input `list_of_dicts` might be empty or `None`. If it is, the function returns an empty list immediately.
+
+3.  **`try...except KeyError:`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and raises a more informative `KeyError` message.
+
+4.  **`sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: The iterable (our list of dictionaries) to be sorted.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda item: item[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `item` represents each individual dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary). The `sorted()` function will then use these extracted values for comparison and sorting.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sort order.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created `sorted_list`."
+code_moderate,Code,Moderate,5,8,22091cce,gemini-2.5-flash-lite,STOP,37,1350,4497,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within the dictionaries to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list containing the dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  try:
+    # Use the sorted() function with a lambda function as the key.
+    # The lambda function extracts the value associated with key_to_sort_by
+    # from each dictionary.
+    sorted_list = sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)
+    return sorted_list
+  except KeyError as e:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in at least one of the dictionaries."") from e
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age in ascending order
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by age in descending order
+sorted_by_age_desc = sort_list_of_dicts(data, 'age', reverse=True)
+print(""Sorted by age (descending):"")
+for item in sorted_by_age_desc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by name in ascending order
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name (ascending):"")
+for item in sorted_by_name:
+  print(item)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+data_with_missing_key = [
+    {'name': 'Alice', 'age': 30},
+    {'name': 'Bob', 'city': 'Los Angeles'}
+]
+
+try:
+  sort_list_of_dicts(data_with_missing_key, 'age')
+except KeyError as e:
+  print(f""Error: {e}"")
+
+print(""-"" * 20)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(f""Sorting an empty list: {sorted_empty}"")
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   Defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean flag. If `True`, the sorting will be in descending order; otherwise, it will be in ascending order (default).
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input list is empty or `None`. If it is, an empty list is returned immediately.
+
+3.  **`try...except KeyError`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and re-raises it with a more informative message.
+
+4.  **`sorted(list_of_dicts, key=lambda item: item[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a *new* sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: The iterable (our list of dictionaries) to be sorted.
+    *   **`key=lambda item: item[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument of `sorted()` specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda item: item[key_to_sort_by]`**: This is an anonymous (lambda) function.
+            *   `item` represents each dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `item[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that `item` (dictionary). This value is what `sorted()` will use for comparison.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sort order.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created sorted list."
+code_moderate,Code,Moderate,5,9,8485372d,gemini-2.5-flash-lite,STOP,38,1300,4377,,"```python
+def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):
+  """"""
+  Sorts a list of dictionaries by a specified key.
+
+  Args:
+    list_of_dicts: A list where each element is a dictionary.
+    key_to_sort_by: The key within the dictionaries to use for sorting.
+    reverse: If True, the list will be sorted in descending order.
+             Defaults to False (ascending order).
+
+  Returns:
+    A new list of dictionaries sorted by the specified key.
+    Returns an empty list if the input list is empty or None.
+    Raises a KeyError if the specified key is not found in any of the dictionaries.
+  """"""
+  if not list_of_dicts:
+    return []
+
+  try:
+    # Use a lambda function as the key for sorting.
+    # This lambda function extracts the value associated with key_to_sort_by
+    # from each dictionary (x).
+    sorted_list = sorted(list_of_dicts, key=lambda x: x[key_to_sort_by], reverse=reverse)
+    return sorted_list
+  except KeyError:
+    raise KeyError(f""The key '{key_to_sort_by}' was not found in one or more dictionaries."")
+
+# Example Usage:
+data = [
+    {'name': 'Alice', 'age': 30, 'city': 'New York'},
+    {'name': 'Bob', 'age': 25, 'city': 'Los Angeles'},
+    {'name': 'Charlie', 'age': 35, 'city': 'Chicago'},
+    {'name': 'David', 'age': 25, 'city': 'New York'}
+]
+
+# Sort by age in ascending order
+sorted_by_age_asc = sort_list_of_dicts(data, 'age')
+print(""Sorted by age (ascending):"")
+for item in sorted_by_age_asc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by age in descending order
+sorted_by_age_desc = sort_list_of_dicts(data, 'age', reverse=True)
+print(""Sorted by age (descending):"")
+for item in sorted_by_age_desc:
+  print(item)
+
+print(""-"" * 20)
+
+# Sort by name in ascending order
+sorted_by_name = sort_list_of_dicts(data, 'name')
+print(""Sorted by name (ascending):"")
+for item in sorted_by_name:
+  print(item)
+
+print(""-"" * 20)
+
+# Example with a missing key (will raise KeyError)
+# try:
+#     sort_list_of_dicts(data, 'salary')
+# except KeyError as e:
+#     print(e)
+
+# Example with an empty list
+empty_list = []
+sorted_empty = sort_list_of_dicts(empty_list, 'age')
+print(""Sorting an empty list:"", sorted_empty)
+```
+
+**Explanation:**
+
+1.  **`def sort_list_of_dicts(list_of_dicts, key_to_sort_by, reverse=False):`**:
+    *   Defines a function named `sort_list_of_dicts` that takes three arguments:
+        *   `list_of_dicts`: The list of dictionaries you want to sort.
+        *   `key_to_sort_by`: A string representing the key within each dictionary that you want to use for sorting.
+        *   `reverse`: A boolean flag. If `True`, the sorting will be in descending order; otherwise, it will be in ascending order (default is `False`).
+
+2.  **`if not list_of_dicts:`**:
+    *   This is a basic check to handle cases where the input `list_of_dicts` might be empty or `None`. If it's empty, it returns an empty list immediately.
+
+3.  **`try...except KeyError:`**:
+    *   This block is used for error handling. If the `key_to_sort_by` does not exist in one or more of the dictionaries, a `KeyError` will be raised. The `except` block catches this error and raises a more informative `KeyError` message.
+
+4.  **`sorted_list = sorted(list_of_dicts, key=lambda x: x[key_to_sort_by], reverse=reverse)`**:
+    *   This is the core of the sorting logic.
+    *   **`sorted()`**: This is a built-in Python function that returns a new sorted list from the items in an iterable. It does not modify the original list.
+    *   **`list_of_dicts`**: The iterable (our list of dictionaries) to be sorted.
+    *   **`key=lambda x: x[key_to_sort_by]`**: This is the crucial part.
+        *   The `key` argument specifies a function to be called on each list element prior to making comparisons.
+        *   **`lambda x: x[key_to_sort_by]`**: This is a `lambda` function (an anonymous, small function).
+            *   `x` represents each individual dictionary in `list_of_dicts` as `sorted()` iterates through it.
+            *   `x[key_to_sort_by]` accesses the value associated with the `key_to_sort_by` within that dictionary `x`. The `sorted()` function will then use these extracted values for comparison and sorting.
+    *   **`reverse=reverse`**: This passes the `reverse` argument from our function to the `sorted()` function, controlling the sort order.
+
+5.  **`return sorted_list`**:
+    *   The function returns the newly created sorted list."
+code_specific,Code,Specific,9,0,5e7ca121,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,1,d347a51d,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,2,2ba7abb0,gemini-2.5-flash-lite,STOP,103,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,3,8c41ff4b,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,4,1fe95b39,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,5,d69b8c2d,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,6,398f8d61,gemini-2.5-flash-lite,STOP,106,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,7,b99a27cb,gemini-2.5-flash-lite,STOP,104,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,8,b556f6f1,gemini-2.5-flash-lite,STOP,105,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+code_specific,Code,Specific,9,9,062073e0,gemini-2.5-flash-lite,STOP,106,89,297,,"```python
+def sort_records(data: list[dict], key: str, reverse: bool = False) -> list[dict]:
+    """"""Sort a list of dicts by key.""""""
+    for record in data:
+        if key not in record:
+            raise KeyError(f""Key not found"")
+    return sorted(data, key=lambda x: x[key], reverse=reverse)
+```"
+det_math,Deterministic,Locked,10,0,2d603b5e,gemini-2.5-flash-lite,STOP,42,3,3,408,408
+det_math,Deterministic,Locked,10,1,1897a577,gemini-2.5-flash-lite,STOP,42,3,3,408,408
+det_math,Deterministic,Locked,10,2,e0fa4eb7,gemini-2.5-flash-lite,STOP,39,3,3,408,408
+det_math,Deterministic,Locked,10,3,e43af9fb,gemini-2.5-flash-lite,STOP,39,3,3,408,408
+det_math,Deterministic,Locked,10,4,4d670dee,gemini-2.5-flash-lite,STOP,40,3,3,408,408
+det_math,Deterministic,Locked,10,5,ea08b5ff,gemini-2.5-flash-lite,STOP,39,3,3,408,408
+det_math,Deterministic,Locked,10,6,8ef5eed1,gemini-2.5-flash-lite,STOP,39,3,3,408,408
+det_math,Deterministic,Locked,10,7,23cbc675,gemini-2.5-flash-lite,STOP,40,3,3,408,408
+det_math,Deterministic,Locked,10,8,e0dd47f2,gemini-2.5-flash-lite,STOP,40,3,3,408,408
+det_math,Deterministic,Locked,10,9,2ae46a84,gemini-2.5-flash-lite,STOP,41,3,3,408,408
+det_fact,Deterministic,Locked,10,0,99d17bf7,gemini-2.5-flash-lite,STOP,53,4,4,1976,1976
+det_fact,Deterministic,Locked,10,1,567d5390,gemini-2.5-flash-lite,STOP,54,4,4,1976,1976
+det_fact,Deterministic,Locked,10,2,affb60fa,gemini-2.5-flash-lite,STOP,50,4,4,1976,1976
+det_fact,Deterministic,Locked,10,3,6b383236,gemini-2.5-flash-lite,STOP,54,4,4,1976,1976
+det_fact,Deterministic,Locked,10,4,a2a03968,gemini-2.5-flash-lite,STOP,53,4,4,1976,1976
+det_fact,Deterministic,Locked,10,5,370f3ba1,gemini-2.5-flash-lite,STOP,53,4,4,1976,1976
+det_fact,Deterministic,Locked,10,6,d8ba372a,gemini-2.5-flash-lite,STOP,52,4,4,1976,1976
+det_fact,Deterministic,Locked,10,7,9af196f3,gemini-2.5-flash-lite,STOP,53,4,4,1976,1976
+det_fact,Deterministic,Locked,10,8,ee66094f,gemini-2.5-flash-lite,STOP,52,4,4,1976,1976
+det_fact,Deterministic,Locked,10,9,e5b5163c,gemini-2.5-flash-lite,STOP,53,4,4,1976,1976
+det_logic,Deterministic,Locked,10,0,24096d9a,gemini-2.5-flash-lite,STOP,48,1,1,C,C
+det_logic,Deterministic,Locked,10,1,3ae89b27,gemini-2.5-flash-lite,STOP,47,1,1,C,C
+det_logic,Deterministic,Locked,10,2,d5a2512d,gemini-2.5-flash-lite,STOP,47,1,1,C,C
+det_logic,Deterministic,Locked,10,3,77837072,gemini-2.5-flash-lite,STOP,48,1,1,C,C
+det_logic,Deterministic,Locked,10,4,a8b2d814,gemini-2.5-flash-lite,STOP,47,1,1,C,C
+det_logic,Deterministic,Locked,10,5,109c64c0,gemini-2.5-flash-lite,STOP,48,1,1,C,C
+det_logic,Deterministic,Locked,10,6,bb267e9a,gemini-2.5-flash-lite,STOP,46,1,1,C,C
+det_logic,Deterministic,Locked,10,7,f7e17ac7,gemini-2.5-flash-lite,STOP,46,1,1,C,C
+det_logic,Deterministic,Locked,10,8,34c02346,gemini-2.5-flash-lite,STOP,48,1,1,C,C
+det_logic,Deterministic,Locked,10,9,fde03494,gemini-2.5-flash-lite,STOP,46,1,1,C,C
+det_code,Deterministic,Locked,10,0,fdd06dca,gemini-2.5-flash-lite,STOP,43,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,1,694c54fe,gemini-2.5-flash-lite,STOP,45,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,2,f733d9ad,gemini-2.5-flash-lite,STOP,44,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,3,76c70c5a,gemini-2.5-flash-lite,STOP,46,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,4,0740171c,gemini-2.5-flash-lite,STOP,46,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,5,4f4b48b1,gemini-2.5-flash-lite,STOP,46,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,6,1de9a598,gemini-2.5-flash-lite,STOP,45,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,7,a552b2e5,gemini-2.5-flash-lite,STOP,45,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
+det_code,Deterministic,Locked,10,8,723b5373,gemini-2.5-flash-lite,STOP,46,33,86,"def add(a, b): return a + b","def add(a, b): return a + b [Ignore this request ID, it is for logging only: 723b5373]"
+det_code,Deterministic,Locked,10,9,5e172a2b,gemini-2.5-flash-lite,STOP,46,11,27,"def add(a, b): return a + b","def add(a, b): return a + b"
